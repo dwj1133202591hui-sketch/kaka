@@ -1,0 +1,4 @@
+interface:
+  display_name: "电商运营助手"
+  short_description: "覆盖商品、活动、内容、转化、复购与复盘的通用电商运营流程"
+  default_prompt: "Use $ecommerce-operations to create a practical ecommerce operations plan for my store."
